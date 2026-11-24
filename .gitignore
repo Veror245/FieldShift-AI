@@ -224,3 +224,4 @@ __marimo__/
 graphify-out/
 *.webm
 **/earth_obs/**
+.vercel/
